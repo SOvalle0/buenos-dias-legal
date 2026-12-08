@@ -5,7 +5,7 @@ permalink: /privacidad/
 
 # Política de privacidad de Buenos Días
 
-Versión 1.5. Vigente desde el 25 de octubre de 2026.
+Versión 1.6. Vigente desde el 8 de diciembre de 2026.
 
 Buenos Días es una app para conocerte mejor. Para eso necesita guardar cosas que le cuentas sobre ti. Acá te decimos qué guardamos, para qué, con quién lo compartimos y cómo lo borras.
 
@@ -78,8 +78,10 @@ Buenos Días usa Gemini, la inteligencia artificial de Google, para escribir las
 
 Para eso le enviamos un resumen: tu tendencia de los últimos días, cómo te has sentido, comparaciones de tu sueño y tus hábitos, también los que trae Salud, algunas de tus notas recientes, tu perfil de autoconocimiento, lo que respondiste al empezar a usar la app y qué tan cargado está tu día. De tu calendario solo enviamos cuántas reuniones tienes y a qué hora es la primera, nunca sus nombres.
 
+También la usamos, solo cuando tú lo pides en tu tarjeta del día, para darte ideas para escribir y para ordenar un texto que escribiste. Para eso le enviamos lo que escribiste en tu tarjeta ese día, tu ánimo y los hábitos que completaste, también los que marca Salud. Nunca tus fotos, tus audios ni tus lugares. Tú eliges si usas lo que te propone: nada se publica solo.
+
 - Te pedimos permiso antes de enviar nada, y puedes retirarlo cuando quieras en la sección Privacidad de la app.
-- Si dices que no, la app sigue funcionando sin esas preguntas.
+- Si dices que no, la app sigue funcionando sin esas preguntas y sin la ayuda para escribir tu tarjeta.
 - Google procesa esos textos por encargo nuestro y no los usa para entrenar su inteligencia artificial.
 - Lo que la inteligencia artificial escribe puede tener errores. No es un consejo médico ni psicológico.
 
