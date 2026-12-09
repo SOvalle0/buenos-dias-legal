@@ -5,7 +5,7 @@ permalink: /terminos/
 
 # Términos de servicio de Buenos Días
 
-Versión 1. Vigentes desde el 21 de octubre de 2026.
+Versión 1.1. Vigentes desde el 9 de diciembre de 2026.
 
 Estas son las reglas para usar Buenos Días. Al crear tu cuenta las aceptas. Si no estás de acuerdo, no uses la app.
 
@@ -47,7 +47,9 @@ No toleramos el contenido ofensivo ni a los usuarios abusivos. Puedes reportar u
 
 Algunas preguntas y lecturas de la app las escribe una inteligencia artificial a partir de lo que registras. Puede equivocarse. No es un consejo médico, psicológico, legal ni financiero, y no reemplaza la opinión de un profesional.
 
-Puedes usar la app sin esa función.
+También puede darte ideas para tu tarjeta del día u ordenar un texto tuyo. Tú eliges si lo usas, y lo que publicas sigue siendo tuyo.
+
+Puedes usar la app sin la inteligencia artificial.
 
 ## 7. Datos de salud y bienestar
 
