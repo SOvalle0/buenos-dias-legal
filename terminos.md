@@ -5,7 +5,7 @@ permalink: /terminos/
 
 # Términos de servicio de Buenos Días
 
-Versión 1.1. Vigentes desde el 8 de diciembre de 2026.
+Versión 1.1. Vigentes desde el 9 de diciembre de 2026.
 
 Estas son las reglas para usar Buenos Días. Al crear tu cuenta las aceptas. Si no estás de acuerdo, no uses la app.
 

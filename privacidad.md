@@ -5,7 +5,7 @@ permalink: /privacidad/
 
 # Política de privacidad de Buenos Días
 
-Versión 1.6. Vigente desde el 8 de diciembre de 2026.
+Versión 1.6. Vigente desde el 9 de diciembre de 2026.
 
 Buenos Días es una app para conocerte mejor. Para eso necesita guardar cosas que le cuentas sobre ti. Acá te decimos qué guardamos, para qué, con quién lo compartimos y cómo lo borras.
 
