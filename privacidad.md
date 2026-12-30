@@ -5,7 +5,7 @@ permalink: /privacidad/
 
 # Política de privacidad de Buenos Días
 
-Versión 1.6. Vigente desde el 9 de diciembre de 2026.
+Versión 1.7. Vigente desde el 30 de diciembre de 2026.
 
 Buenos Días es una app para conocerte mejor. Para eso necesita guardar cosas que le cuentas sobre ti. Acá te decimos qué guardamos, para qué, con quién lo compartimos y cómo lo borras.
 
@@ -93,9 +93,9 @@ La app te pide cada permiso por separado y funciona aunque digas que no.
 |---|---|
 | Salud | Leemos tu sueño, tus pasos, tu ejercicio, tu energía activa y tus minutos de atención plena. Esos datos se quedan en tu teléfono. De ahí salen solo tus puntos del día, si cumpliste la meta de un reto en que participas y, si aceptas la inteligencia artificial, un resumen de tu sueño y tus hábitos (sección 4). Si nos das ese permiso, también guardamos en Salud el ánimo, el sueño y el agua que anotas, y tus meditaciones guiadas, para que no se pierdan si cambias de teléfono. No usamos nada de Salud para publicidad |
 | Calendario | Vemos cuántas reuniones tienes hoy. No guardamos los detalles de tus eventos |
-| Ubicación | La usamos para mostrarte el clima y para que puedas agregar un lugar a tu diario. Para el clima se la mandamos al servicio del clima de Apple. No la guardamos |
+| Ubicación | La usamos para mostrarte el clima: se la mandamos al servicio del clima de Apple y no la guardamos. Para agregar un lugar a tu tarjeta no la usamos: buscas el lugar por su nombre, lo que escribes va a la búsqueda de lugares de Apple y en la tarjeta queda solo el nombre |
 | Cámara, micrófono y fotos | Solo para las fotos que sacas o eliges y las notas de voz que grabas |
-| Bluetooth y red local | Para el Radar de Aura, que encuentra amigos cerca. Mientras lo tienes abierto, las personas cercanas que usan la app ven tu primer nombre. Se apaga solo a las 2 horas |
+| Bluetooth, red local y medición de cercanía | Para Cerca de ti, que encuentra a personas que están a tu lado con la app. Mientras lo tienes abierto, quienes también lo tienen abierto cerca de ti ven tu primer nombre. Si se conectan, cada uno ve en la pantalla a qué distancia está el otro. Se apaga solo a las 2 horas |
 
 ## 6. Con quién compartimos tus datos
 
