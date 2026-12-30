@@ -5,7 +5,7 @@ permalink: /privacidad/
 
 # Política de privacidad de Buenos Días
 
-Versión 1.7. Vigente desde el 30 de diciembre de 2026.
+Versión 1.8. Vigente desde el 30 de diciembre de 2026.
 
 Buenos Días es una app para conocerte mejor. Para eso necesita guardar cosas que le cuentas sobre ti. Acá te decimos qué guardamos, para qué, con quién lo compartimos y cómo lo borras.
 
@@ -34,7 +34,7 @@ Para cualquier consulta o solicitud sobre tus datos, escribe a [buenosdiasapp1@g
 | Tus amistades, tus solicitudes, las personas que bloqueaste y los retos en que participas | Para la parte social de la app. Los bloqueos se guardan en tu cuenta para que sigan si cambias de teléfono |
 | Tu código y tu link para invitar | Para que tus amigos te encuentren. Los puedes cambiar cuando quieras, y el anterior deja de servir |
 | Un identificador de tu teléfono | Para mandarte notificaciones |
-| Los reportes que haces: a quién reportas y por qué | Para revisar el contenido y cuidar a la comunidad |
+| Los reportes: los que haces (a quién reportas y por qué) y los que otros hacen sobre lo tuyo | Para cuidar a la comunidad. Una persona del equipo de Buenos Días mira lo reportado, con su texto y sus fotos, y decide si lo quita o cierra una cuenta, como dicen los términos |
 | Lo que nos escribes en la app: comentarios, ideas y respuestas a encuestas | Lo lee el equipo de Buenos Días para mejorar la app, sin saber quién lo escribió, salvo que marques que te podemos escribir. Se borra cuando eliminas tu cuenta |
 | Lo que aceptaste sobre tus datos y cuándo | Para tener constancia de tu permiso y no volver a preguntarte si reinstalas la app |
 | Datos técnicos, como tu dirección de internet al conectarte | Para que la app funcione y sea segura |
@@ -95,7 +95,7 @@ La app te pide cada permiso por separado y funciona aunque digas que no.
 | Calendario | Vemos cuántas reuniones tienes hoy. No guardamos los detalles de tus eventos |
 | Ubicación | La usamos para mostrarte el clima: se la mandamos al servicio del clima de Apple y no la guardamos. Para agregar un lugar a tu tarjeta no la usamos: buscas el lugar por su nombre, lo que escribes va a la búsqueda de lugares de Apple y en la tarjeta queda solo el nombre |
 | Cámara, micrófono y fotos | Solo para las fotos que sacas o eliges y las notas de voz que grabas |
-| Bluetooth, red local y medición de cercanía | Para Cerca de ti, que encuentra a personas que están a tu lado con la app. Mientras lo tienes abierto, quienes también lo tienen abierto cerca de ti ven tu primer nombre. Si se conectan, cada uno ve en la pantalla a qué distancia está el otro. Se apaga solo a las 2 horas |
+| Bluetooth, red local y medición de cercanía | Para Cerca de ti, que encuentra a personas que están a tu lado con la app. Mientras lo tienes abierto, quienes también lo tienen abierto cerca de ti ven tu primer nombre. Si se conectan, cada uno ve en la pantalla a qué distancia está el otro y, si el teléfono lo permite, hacia qué lado. Se apaga solo a las 2 horas |
 
 ## 6. Con quién compartimos tus datos
 
